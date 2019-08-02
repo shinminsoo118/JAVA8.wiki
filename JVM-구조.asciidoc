@@ -1,6 +1,6 @@
 ## Part1 JVM(Java Virtual Machine)
 
-![123](https://t1.daumcdn.net/cfile/tistory/9973563D5ACE031521)
+![JVM 그림](https://t1.daumcdn.net/cfile/tistory/9973563D5ACE031521)
 
 
 
