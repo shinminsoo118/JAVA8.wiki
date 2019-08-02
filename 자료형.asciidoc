@@ -1,0 +1,7 @@
+1. Java Data Type
+- Primitive Type
+- Reference Type
+
+2. Primitive Type
+ - 자바에서 기본 자료형은 반드시 사용하기 전에 선언되어야 합니다. OS에 따라 자료형의 길이가 변하지 않습니다.<br />
+비객체 타입입니다. 따라서 null값을 가질 수 없습니다.
